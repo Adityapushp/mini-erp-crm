@@ -3,6 +3,8 @@
 A small ERP/CRM system for a wholesale/distribution company: customers, products/stock,
 sales challans, and role-based access for Admin, Sales, Warehouse, and Accounts teams.
 
+# Live Link: https://mini-erp-crm-olive.vercel.app/login
+
 ## Architecture
 
 ```
