@@ -57,10 +57,6 @@ export default function LoginPage() {
             {loading ? "Signing in…" : "Sign in"}
           </button>
         </form>
-        <p style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 18 }}>
-          Test logins: admin@erp.test · sales@erp.test · warehouse@erp.test ·
-          accounts@erp.test — password: Password123!
-        </p>
       </div>
     </div>
   );
